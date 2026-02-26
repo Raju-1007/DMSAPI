@@ -1,0 +1,350 @@
+****Only for CIG, DIG CARD, DAG_01 and Income Tax User files*****
+
+
+[
+  {
+    "roleBasePathAccess": "/igrs/misDashboard/dashBoardfile",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/CertifiedCopy",
+    "loginType": [CIG, DIGCARD, DAG_01, INCOMETAX USER],
+    "loginName": [CIG, DIGCARD, DAG, INCOMETAX]
+  },
+  {
+    "roleBasePathAccess": "/igrs/Usercreation/CreatenewUser",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/StockHoldingReports",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/Prohb",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/documentstatusreport",
+    "loginType":[CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/Anywhere",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/ocireport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/NriReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": " /igrs/reports/sgpa",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/MisAnywhereRegCountReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": " /igrs/reports/PDEApplicationsWithoutCSNumber",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/PaidAndPayableReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/SMSReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/RuralMutationReports",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/RuralMutationByProperty",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/UrbanMutationReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/UrbanMutationbyProperty",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/50CIncomeTaxReport",
+    "loginType": [CIG, DIGCARD, DAG_01, INCOMETAX USER],
+    "loginName": [CIG, DIGCARD, DAG, INCOMETAX]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/IncomeTaxAirReport",
+    "loginType": [CIG, DIGCARD, DAG_01, INCOMETAX USER],
+    "loginName": [CIG, DIGCARD, DAG, INCOMETAX]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/cibincometaxreport",
+    "loginType": [CIG, DIGCARD, DAG_01, INCOMETAX USER],
+    "loginName": [CIG, DIGCARD, DAG, INCOMETAX]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/SFTIncomeTaxReport",
+    "loginType": [CIG, DIGCARD, DAG_01, INCOMETAX USER],
+    "loginName": [CIG, DIGCARD, DAG, INCOMETAX]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/HMRRevenueReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/SMRRevenueReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/GrievanceMIS",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/FirmsReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/SocietiesReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/Challans",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/HOAWiseChallans",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/HeadOfAccount",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/StockHoldingChallans",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/ChallanReconciliation",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/ChallanSyncReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/prohibitedProperty",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/prohibitedPropertyDenotify",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/misFormReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": " /igrs/reports/SlotsReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/UnutilizedSlotsReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/CheckSlipReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/EditIndexMisReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/StampsReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/StampsStockReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/stampsTrackingReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/TdAllocationReports",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/HighValueDoc",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/General",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/TrendAnalysis",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/RevenueParticulars",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/GrossPayableReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": " /igrs/reports/NetPayableReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/GrossPaidReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/NetPaidReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/GrossPaidWeeklyReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/NetPaidWeeklyReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/CRDAGeneral",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/CRDARevenue",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/DepartmentLoginReports/TopN",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/DepartmentLoginReports/RandomDoc",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/DepartmentLoginReports/documentDetails",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/CCReports",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/ECReports",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/MISAnywhere/ListOfTransactionsPending",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/DepartmentLoginReports/Bycriteria",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/DepartmentLoginReports/Subindexes",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/DepartmentLoginReports/MultipleDocument",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports/Reports/eSignCountsReport",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/reports",
+    "loginType": [CIG, DIGCARD, DAG_01],
+    "loginName": [CIG, DIGCARD, DAG]
+  },
+  {
+    "roleBasePathAccess": "/igrs/NameSearch/AgreementPage",
+    "loginType": [],
+    "loginName": []
+  },
+  {
+    "roleBasePathAccess": "/igrs/NameSearch/CreatesubUser",
+    "loginType": [],
+    "loginName": []
+  }
+]
